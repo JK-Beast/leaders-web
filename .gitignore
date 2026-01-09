@@ -1,0 +1,25 @@
+# Git 설정 파일
+
+# Node.js
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# 로컬 전용 파일
+*.bat
+*.ppk
+*.pem
+ssh_config
+*.md
+!README.md
+
+# 설정 파일
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# 임시 파일
+*.tmp
+*.log
+*.bak
